@@ -1,3 +1,6 @@
+## version 2.18
+move DB to cloud and use cat_boost
+
 ## version 2.17
 fic rank_learn
 
